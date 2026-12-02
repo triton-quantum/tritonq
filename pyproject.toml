@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tritonq"
+version = "0.1.0a1"
+description = "Triton-Quantum: quantum simulation kernels extracted from FlagQuantum"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = ["numpy>=1.23"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.optional-dependencies]
+cuda = ["torch>=2.4", "triton>=3.0; sys_platform == 'linux' and platform_machine == 'x86_64'"]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/triton-quantum/tritonq"
+Repository = "https://github.com/triton-quantum/tritonq"
+Issues = "https://github.com/triton-quantum/tritonq/issues"
+FlagQuantum = "https://github.com/flagos-ai/FlagQuantum"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,12 @@
+Triton-Quantum (tritonq)
+
+This distribution includes a Triton diagonal statevector kernel derived from
+FlagQuantum (https://github.com/flagos-ai/FlagQuantum), licensed under the
+Apache License, Version 2.0. The original contributors retain their rights.
+
+Upstream revision: 0fe0536a1a2ed9e7ef9c327414861d8b224ed0b7
+Upstream file: flagquantum/simulation/kernels/triton/statevector_diagonal.py
+Local modifications: replace the upstream type-checking-only JIT import with
+a direct Triton JIT import, and package the module under tritonq.kernels.
+Additional packaging, a NumPy reference implementation, and tests are provided
+in this distribution.
