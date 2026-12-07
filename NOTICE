@@ -4,7 +4,8 @@ This package includes the Triton kernel source from FlagQuantum
 (https://github.com/flagos-ai/FlagQuantum), licensed under Apache-2.0.
 The original contributors retain their rights.
 
-Upstream revision: de1f897be65c510f4aee02d03300f4c595785ba0
+Upstream revision: a10f0b411a331a8924883d9ba4de23df923bc525
+Upstream tree: 4c2bcd12d5e54ec26eea4ee4de5aa0c62ff148cd
 Upstream directory: flagquantum/simulation/kernels/triton/
 Mirrored location: src/tritonq/
 
