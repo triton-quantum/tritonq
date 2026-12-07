@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from tritonq import apply_diagonal_reference
+from tritonq.reference import apply_diagonal_reference
 
 
 def test_z_on_bell_state():

@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from tritonq import apply_diagonal_reference
+from tritonq.reference import apply_diagonal_reference
 
 torch = pytest.importorskip("torch")
 pytest.importorskip("triton")
@@ -10,7 +10,7 @@ pytestmark = pytest.mark.skipif(not torch.cuda.is_available(), reason="CUDA devi
 
 @pytest.mark.parametrize("qubits", [(0,), (2,), (0, 2), (2, 0)])
 def test_triton_against_dense_reference(qubits):
-    from tritonq.kernels.diagonal import apply_complex64_local_diagonal
+    from tritonq.statevector.diagonal import apply_complex64_local_diagonal
 
     rng = np.random.default_rng(7)
     state = (rng.normal(size=(2, 8)) + 1j * rng.normal(size=(2, 8))).astype(np.complex64)

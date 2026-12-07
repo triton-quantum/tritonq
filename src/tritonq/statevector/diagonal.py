@@ -2,11 +2,16 @@
 
 from __future__ import annotations
 
+from typing import TYPE_CHECKING
+
 import torch
 import triton
 import triton.language as tl
 
-from triton import jit
+if TYPE_CHECKING:
+    from .._jit import jit
+else:
+    from triton import jit
 
 
 @jit(do_not_specialize=["first_bit_position", "second_bit_position"])
